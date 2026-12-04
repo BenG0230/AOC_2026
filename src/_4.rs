@@ -2,17 +2,28 @@ use std::path::Path;
 
 use crate::read_file_strings;
 
-pub fn find_barcodes() {
+pub fn find_large_code() {
+    let barcode = read_file_strings(Path::new("res/4/input")).join("");
+
+    for k in 1..=barcode.len() {
+        let code = &barcode[..k];
+        let works = test_code(&barcode, code);
+
+        if works {
+            println!("{k}");
+            break;
+        }
+    }
+}
+
+pub fn find_code() {
     let barcodes = read_file_strings(Path::new("res/4/input"));
     let mut total = 0;
 
     for barcode in barcodes {
-        println!("\n{barcode}");
-        for k in 1..barcode.len() + 1 {
+        for k in 1..=barcode.len() {
             let code = &barcode[..k];
             let works = test_code(&barcode, code);
-
-            println!("{k}-{code}-{works}");
 
             if works {
                 total += k;

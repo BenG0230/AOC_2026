@@ -16,5 +16,6 @@ fn main() {
     // _1::find_most_common();
     // _2::find_dist();
     // _3::find_squares();
-    _4::find_barcodes();
+    _4::find_code();
+    _4::find_large_code();
 }
