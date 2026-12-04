@@ -22,5 +22,5 @@ pub fn find_most_common() {
     let most: u32 = temp[..3].iter().map(|(k, _v)| **k).product();
     let least: u32 = temp[(temp.len() - 3)..].iter().map(|(k, _v)| **k).product();
 
-    println!("{}\n{}", most, least);
+    println!("  {}\n  {}", most, least);
 }

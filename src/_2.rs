@@ -22,7 +22,7 @@ pub fn find_dist() {
             }
         }
 
-        println!("{curr_pos}");
+        println!("  {curr_pos}");
     }
 }
 

@@ -33,5 +33,5 @@ pub fn find_squares() {
         m += 1;
     }
 
-    println!("{count}");
+    println!("  {count}");
 }

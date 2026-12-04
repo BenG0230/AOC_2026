@@ -10,7 +10,7 @@ pub fn find_large_code() {
         let works = test_code(&barcode, code);
 
         if works {
-            println!("{k}");
+            println!("  {k}");
             break;
         }
     }
@@ -32,7 +32,7 @@ pub fn find_code() {
         }
     }
 
-    println!("{total}");
+    println!("  {total}");
 }
 
 fn test_code(barcode: &str, code: &str) -> bool {
