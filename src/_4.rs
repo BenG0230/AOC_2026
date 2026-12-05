@@ -17,7 +17,7 @@ pub fn find_large_code() {
 }
 
 pub fn find_code() {
-    let barcodes = read_file_strings(Path::new("res/4/input"));
+    let barcodes = read_file_strings(Path::new("res/4/test"));
     let mut total = 0;
 
     for barcode in barcodes {
@@ -53,5 +53,6 @@ fn test_code(barcode: &str, code: &str) -> bool {
             return false;
         }
     }
+
     true
 }
