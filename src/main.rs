@@ -5,6 +5,7 @@ mod _2;
 mod _3;
 mod _4;
 mod _5;
+mod _6;
 
 pub fn read_file_strings(path: &Path) -> Vec<String> {
     match fs::read_to_string(path) {
@@ -38,5 +39,10 @@ fn main() {
     println!("\n5:");
     let s = Instant::now();
     _5::generate_numbers();
+    println!("{}ms", s.elapsed().as_micros() as f32 / 1000.0);
+
+    println!("\n6:");
+    let s = Instant::now();
+    _6::solve();
     println!("{}ms", s.elapsed().as_micros() as f32 / 1000.0);
 }

@@ -20,15 +20,14 @@ fn apply_button(button: &str, current_val: String) -> String {
         new_val = (current_val.parse::<i32>().unwrap() / val).to_string();
     } else if button.chars().nth(1).unwrap() == '-' {
         let vals = button.split("->").collect::<Vec<_>>();
-
         new_val = new_val.replace(vals[0], vals[1]);
     } else if button == "oct" {
         let val = current_val.parse::<i32>().unwrap();
-
         new_val = format!("{:o}", val);
     } else if button == "bksp" {
         new_val = new_val[..new_val.len() - 1].to_string();
     } else {
+        // Nothing button
     }
 
     if new_val.len() == 0 {
@@ -71,5 +70,5 @@ pub fn generate_numbers() {
         }
     }
 
-    println!("\t{:?}", visited.iter().sum::<i32>());
+    println!("  {:?}", visited.iter().sum::<i32>());
 }
