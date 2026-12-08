@@ -82,9 +82,7 @@ fn parse_input<'a>(lines: &'a Vec<String>) -> HashMap<&'a str, Location<'a>> {
 }
 
 fn find_item<'a>(item: &'a str, locations: &HashMap<&'a str, Location<'a>>) -> (i32, i32) {
-    print!("{item}");
     let loc = locations.get(item);
-    println!("->{:?}", loc);
     match loc {
         Some(loc) => match loc {
             Location::Pos(x, y) => return (*x, *y),
