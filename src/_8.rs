@@ -29,6 +29,7 @@ fn find_n_character(n: usize, seed: &String) -> char {
 }
 
 pub fn find_password() {
+    // pass the password to the pass warden to pass the pass password challenge
     let lines = read_file_strings(Path::new("res/8/input"));
     let (seed, mut start, length) = parse_input(&lines);
 
